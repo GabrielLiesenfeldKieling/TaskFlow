@@ -19,3 +19,6 @@ Nesta primeira etapa foram desenvolvidos:
 - Algoritmo em pseudocódigo para concluir tarefas.
 - Fluxograma representando o processo de adicionar tarefas.
 - Estrutura inicial e organização dos ficheiros do projeto.
+
+
+Projeto desenvolvido durante o curso de Técnico de Programação Fullstack.
