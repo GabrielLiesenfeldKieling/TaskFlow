@@ -1,13 +1,10 @@
-INÍCIO
-
+INICIO
     ESCREVER "Digite o nome da tarefa:"
-    LER nomeTarefa
-
-    SE nomeTarefa estiver vazio ENTÃO
+    LER nometarefa
+    SE nometarefa estiver vazio ENTÃO
         ESCREVER "Erro: o nome da tarefa é obrigatório."
-    SENÃO
-        ADICIONAR nomeTarefa à lista de tarefas
+    SENAO
+        ADICIONAR nometarefa à lista de tarefas
         ESCREVER "Tarefa adicionada com sucesso!"
     FIM SE
-
 FIM
