@@ -1,0 +1,14 @@
+INICIO
+    ESCREVER "Digite o nome da tarefa que deseja concluir:"
+    LER nometarefa
+      
+    PROCURAR nometarefa na lista de tarefas
+    
+    SE tarefa existir ENTAO
+        ALTERAR estado da tarefa para "Concluída"
+        ESCREVER "Tarefa concluída com sucesso!"
+    SENAO
+        ESCREVER "Erro: tarefa não encontrada."
+    FIM SE
+
+FIM
